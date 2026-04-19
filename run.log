@@ -1,0 +1,142 @@
+2026-04-18 10:52:27 - mlops-batch-job - INFO - ================================================================================
+2026-04-18 10:52:27 - mlops-batch-job - INFO - MLOps Batch Job Started
+2026-04-18 10:52:27 - mlops-batch-job - INFO - Job started at: 2026-04-18T10:52:27.113259
+2026-04-18 10:52:27 - mlops-batch-job - INFO - ================================================================================
+2026-04-18 10:52:27 - mlops-batch-job - INFO - Loading configuration...
+2026-04-18 10:52:27 - mlops-batch-job - ERROR - Unexpected error: argument of type 'NoneType' is not a container or iterable
+Traceback (most recent call last):
+  File "C:\Users\vijay\OneDrive\Desktop\mlops-batch-job\run.py", line 316, in main
+    config = load_config(config_file)
+  File "C:\Users\vijay\OneDrive\Desktop\mlops-batch-job\run.py", line 89, in load_config
+    if key not in config:
+       ^^^^^^^^^^^^^^^^^
+TypeError: argument of type 'NoneType' is not a container or iterable
+2026-04-18 10:52:38 - mlops-batch-job - INFO - ================================================================================
+2026-04-18 10:52:38 - mlops-batch-job - INFO - MLOps Batch Job Started
+2026-04-18 10:52:38 - mlops-batch-job - INFO - Job started at: 2026-04-18T10:52:38.777199
+2026-04-18 10:52:38 - mlops-batch-job - INFO - ================================================================================
+2026-04-18 10:52:38 - mlops-batch-job - INFO - Loading configuration...
+2026-04-18 10:52:38 - mlops-batch-job - ERROR - Unexpected error: argument of type 'NoneType' is not a container or iterable
+Traceback (most recent call last):
+  File "C:\Users\vijay\OneDrive\Desktop\mlops-batch-job\run.py", line 316, in main
+    config = load_config(config_file)
+  File "C:\Users\vijay\OneDrive\Desktop\mlops-batch-job\run.py", line 89, in load_config
+    if key not in config:
+       ^^^^^^^^^^^^^^^^^
+TypeError: argument of type 'NoneType' is not a container or iterable
+2026-04-18 10:53:27 - mlops-batch-job - INFO - ================================================================================
+2026-04-18 10:53:27 - mlops-batch-job - INFO - MLOps Batch Job Started
+2026-04-18 10:53:27 - mlops-batch-job - INFO - Job started at: 2026-04-18T10:53:27.505467
+2026-04-18 10:53:27 - mlops-batch-job - INFO - ================================================================================
+2026-04-18 10:53:27 - mlops-batch-job - INFO - Loading configuration...
+2026-04-18 10:53:27 - mlops-batch-job - ERROR - Unexpected error: argument of type 'NoneType' is not a container or iterable
+Traceback (most recent call last):
+  File "C:\Users\vijay\OneDrive\Desktop\mlops-batch-job\run.py", line 316, in main
+    config = load_config(config_file)
+  File "C:\Users\vijay\OneDrive\Desktop\mlops-batch-job\run.py", line 89, in load_config
+    if key not in config:
+       ^^^^^^^^^^^^^^^^^
+TypeError: argument of type 'NoneType' is not a container or iterable
+2026-04-18 10:55:36 - mlops-batch-job - INFO - ================================================================================
+2026-04-18 10:55:36 - mlops-batch-job - INFO - MLOps Batch Job Started
+2026-04-18 10:55:36 - mlops-batch-job - INFO - Job started at: 2026-04-18T10:55:36.639028
+2026-04-18 10:55:36 - mlops-batch-job - INFO - ================================================================================
+2026-04-18 10:55:36 - mlops-batch-job - INFO - Loading configuration...
+2026-04-18 10:55:36 - mlops-batch-job - ERROR - Value error: Missing required config key: version
+Traceback (most recent call last):
+  File "C:\Users\vijay\OneDrive\Desktop\mlops-batch-job\run.py", line 316, in main
+    config = load_config(config_file)
+  File "C:\Users\vijay\OneDrive\Desktop\mlops-batch-job\run.py", line 90, in load_config
+    raise ValueError(f"Missing required config key: {key}")
+ValueError: Missing required config key: version
+2026-04-18 10:57:27 - mlops-batch-job - INFO - ================================================================================
+2026-04-18 10:57:27 - mlops-batch-job - INFO - MLOps Batch Job Started
+2026-04-18 10:57:27 - mlops-batch-job - INFO - Job started at: 2026-04-18T10:57:27.262433
+2026-04-18 10:57:27 - mlops-batch-job - INFO - ================================================================================
+2026-04-18 10:57:27 - mlops-batch-job - INFO - Loading configuration...
+2026-04-18 10:57:27 - mlops-batch-job - ERROR - Value error: Missing required config key: version
+Traceback (most recent call last):
+  File "C:\Users\vijay\OneDrive\Desktop\mlops-batch-job\run.py", line 316, in main
+    config = load_config(config_file)
+  File "C:\Users\vijay\OneDrive\Desktop\mlops-batch-job\run.py", line 90, in load_config
+    raise ValueError(f"Missing required config key: {key}")
+ValueError: Missing required config key: version
+2026-04-18 10:59:06 - mlops-batch-job - INFO - ================================================================================
+2026-04-18 10:59:06 - mlops-batch-job - INFO - MLOps Batch Job Started
+2026-04-18 10:59:06 - mlops-batch-job - INFO - Job started at: 2026-04-18T10:59:06.990418
+2026-04-18 10:59:06 - mlops-batch-job - INFO - ================================================================================
+2026-04-18 10:59:06 - mlops-batch-job - INFO - Loading configuration...
+2026-04-18 10:59:06 - mlops-batch-job - ERROR - Value error: Missing required config key: version
+Traceback (most recent call last):
+  File "C:\Users\vijay\OneDrive\Desktop\mlops-batch-job\run.py", line 316, in main
+    config = load_config(config_file)
+  File "C:\Users\vijay\OneDrive\Desktop\mlops-batch-job\run.py", line 90, in load_config
+    raise ValueError(f"Missing required config key: {key}")
+ValueError: Missing required config key: version
+2026-04-18 11:02:19 - mlops-batch-job - INFO - ================================================================================
+2026-04-18 11:02:19 - mlops-batch-job - INFO - MLOps Batch Job Started
+2026-04-18 11:02:19 - mlops-batch-job - INFO - Job started at: 2026-04-18T11:02:19.333007
+2026-04-18 11:02:19 - mlops-batch-job - INFO - ================================================================================
+2026-04-18 11:02:19 - mlops-batch-job - INFO - Loading configuration...
+2026-04-18 11:02:19 - mlops-batch-job - ERROR - Value error: Missing required config key: version
+Traceback (most recent call last):
+  File "C:\Users\vijay\OneDrive\Desktop\mlops-batch-job\run.py", line 316, in main
+    config = load_config(config_file)
+  File "C:\Users\vijay\OneDrive\Desktop\mlops-batch-job\run.py", line 90, in load_config
+    raise ValueError(f"Missing required config key: {key}")
+ValueError: Missing required config key: version
+2026-04-18 11:02:58 - mlops-batch-job - INFO - ================================================================================
+2026-04-18 11:02:58 - mlops-batch-job - INFO - MLOps Batch Job Started
+2026-04-18 11:02:58 - mlops-batch-job - INFO - Job started at: 2026-04-18T11:02:58.267673
+2026-04-18 11:02:58 - mlops-batch-job - INFO - ================================================================================
+2026-04-18 11:02:58 - mlops-batch-job - INFO - Loading configuration...
+2026-04-18 11:02:58 - mlops-batch-job - INFO -   - Version: v1
+2026-04-18 11:02:58 - mlops-batch-job - INFO -   - Rolling window: 20
+2026-04-18 11:02:58 - mlops-batch-job - INFO -   - Seed: 42
+2026-04-18 11:02:58 - mlops-batch-job - INFO -   - Signal threshold: 0.5
+2026-04-18 11:02:58 - mlops-batch-job - INFO - Loading data...
+2026-04-18 11:02:58 - mlops-batch-job - INFO -   - Rows loaded: 20
+2026-04-18 11:02:58 - mlops-batch-job - INFO -   - Columns: ['close']
+2026-04-18 11:02:58 - mlops-batch-job - INFO - Calculating rolling mean...
+2026-04-18 11:02:58 - mlops-batch-job - INFO -   - Window size: 20
+2026-04-18 11:02:58 - mlops-batch-job - INFO -   - Valid values: 1
+2026-04-18 11:02:58 - mlops-batch-job - INFO - Generating binary signal...
+2026-04-18 11:02:58 - mlops-batch-job - INFO -   - Total signals: 20
+2026-04-18 11:02:58 - mlops-batch-job - INFO -   - Signal 1s: 1
+2026-04-18 11:02:58 - mlops-batch-job - INFO -   - Signal rate: 0.0500
+2026-04-18 11:02:58 - mlops-batch-job - INFO - Calculating metrics...
+2026-04-18 11:02:58 - mlops-batch-job - INFO -   - Signal rate: 0.05
+2026-04-18 11:02:58 - mlops-batch-job - INFO -   - Latency: 126ms
+2026-04-18 11:02:58 - mlops-batch-job - INFO - Writing metrics to JSON...
+2026-04-18 11:02:58 - mlops-batch-job - INFO - {
+  "version": "v1",
+  "rows_processed": 20,
+  "metric": "signal_rate",
+  "value": 0.05,
+  "latency_ms": 126,
+  "seed": 42,
+  "status": "success"
+}
+2026-04-18 11:02:58 - mlops-batch-job - INFO - ================================================================================
+2026-04-18 11:02:58 - mlops-batch-job - INFO -   - Status: SUCCESS
+2026-04-18 11:02:58 - mlops-batch-job - INFO -   - Total latency: 126.56ms
+2026-04-18 11:02:58 - mlops-batch-job - INFO -   - End time: 2026-04-18T11:02:58.399665
+2026-04-18 11:02:58 - mlops-batch-job - INFO - ================================================================================
+2026-04-19 14:18:05,358 - INFO - Job start timestamp: 2026-04-19T14:18:05.358677
+2026-04-19 14:18:05,359 - INFO - Loading config from config.yaml
+2026-04-19 14:18:05,360 - INFO - Config loaded + validated (seed=42, window=5, version=v1)
+2026-04-19 14:18:05,360 - INFO - Loading dataset from data/data.csv
+2026-04-19 14:18:05,388 - INFO - Rows loaded: 10000
+2026-04-19 14:18:05,388 - INFO - Processing steps: rolling mean
+2026-04-19 14:18:05,405 - INFO - Processing steps: signal generation
+2026-04-19 14:18:05,416 - INFO - Metrics summary: {"version": "v1", "rows_processed": 10000, "metric": "signal_rate", "value": 0.4989, "latency_ms": 56, "seed": 42, "status": "success"}
+2026-04-19 14:18:05,417 - INFO - Job end + status: success
+2026-04-19 14:20:21,437 - INFO - Job start timestamp: 2026-04-19T14:20:21.437603
+2026-04-19 14:20:21,437 - INFO - Loading config from config.yaml
+2026-04-19 14:20:21,438 - INFO - Config loaded + validated (seed=42, window=5, version=v1)
+2026-04-19 14:20:21,438 - INFO - Loading dataset from data.csv
+2026-04-19 14:20:21,450 - INFO - Rows loaded: 10000
+2026-04-19 14:20:21,450 - INFO - Processing steps: rolling mean
+2026-04-19 14:20:21,451 - INFO - Processing steps: signal generation
+2026-04-19 14:20:21,454 - INFO - Metrics summary: {"version": "v1", "rows_processed": 10000, "metric": "signal_rate", "value": 0.4989, "latency_ms": 16, "seed": 42, "status": "success"}
+2026-04-19 14:20:21,456 - INFO - Job end + status: success
